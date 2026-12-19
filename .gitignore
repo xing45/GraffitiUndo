@@ -1,0 +1,8 @@
+bin/
+obj/
+artifacts/
+*.log
+*.user
+.vs/
+*.bak
+*.bak_*
